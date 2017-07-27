@@ -1,5 +1,7 @@
 # Alumni
 
+https://linguistics.arizona.edu/hlt-internships
+
 ### [Trevor Sullivan](https://www.linkedin.com/in/trevortds/)
 **Job**: Professional Services Engineer at ayfie, Inc  
 **Graduated**: 2017  
