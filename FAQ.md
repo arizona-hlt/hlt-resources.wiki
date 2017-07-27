@@ -1,1 +1,7 @@
 # FAQ
+
+### *How do I get X running on Windows?*
+ - Good luck finding assistance with this.  You might consider [using the Linux Subsystem](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide) for your work.
+
+### *What are some good ways to find an internship?*
+  - See the [internships page](https://github.com/arizona-hlt/hlt-resources/wiki/Internships) for some suggestions.
