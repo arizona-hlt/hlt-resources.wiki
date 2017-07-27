@@ -23,7 +23,7 @@ Currently, the CLU Lab has four research machines:
  - `amy`
    - 20 cores
    - 188 GB RAM
- - `river
+ - `river`
    - Largely retired. Mostly used for demos now.
    - 16 cores
    - 125 GB RAM
