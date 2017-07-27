@@ -6,7 +6,9 @@ The reason Anaconda is recommended, rather than the native version of Python you
 
 ## Python 3 or Python 2?
 
-Python 3! Why? Because Python 3 handles different encodings much better than Python 2. [Click here to read more](http://pythoncentral.io/encoding-and-decoding-strings-in-python-3-x/)
+Python 3! Why? Because Python 3 handles different encodings much better than Python 2. [Click here to read more](http://pythoncentral.io/encoding-and-decoding-strings-in-python-3-x/). 
+
+It also has more deep learning libraries, more libraries in general, and Python 2 is officially ending support soon. There's really not any good reason to use Python 2 anymore. 
 
 ## Python tutorials
 
