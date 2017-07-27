@@ -1,6 +1,7 @@
 ## Introductory Resources for Neural Networks
 If you don't know anything about NNs, we recommend you start with these sources:
-* [How Deep Neural Networks work](https://youtu.be/ILsA4nyG7I0?list=PLVZqlMpoM6kbaeySxhdtgQPFEC5nV7Faa)
+* Michael Nielsen's http://neuralnetworksanddeeplearning.com
+* [How Deep Neural Networks work](https://youtu.be/ILsA4nyG7I0?list=PLVZqlMpoM6kbaeySxhdtgQPFEC5nV7Faa) (video series)
 
 
 ## Other Resources for Neural Networks
