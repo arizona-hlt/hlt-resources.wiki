@@ -10,6 +10,19 @@ Python 3! Why? Because Python 3 handles different encodings much better than Pyt
 
 It also has more deep learning libraries, more libraries in general, and Python 2 is officially ending support soon. There's really not any good reason to use Python 2 anymore. 
 
+
+## Jupyter Notebooks 
+[Jupyter Notebooks](http://jupyter.org/) is one way to make programming in Python more interactive. You can start a Jupyter Notebook session on your local computer by typing `jupyter notebook` in the terminal, which will connect to your local host.  
+
+If you would like to use the Jupyter notebooks on a remote server, you can use SSH tunneling.
+
+`ssh -L 8888:localhost:8888 <user>@<server>`
+
+then you just connect to localhost:8888
+
+Or you could do `ssh -L 80:<server>:8888 <user>@<server>` and you don't have to specify the port, just type "localhost" in the browser.
+ 
+
 ## Python tutorials
 
 
@@ -41,3 +54,7 @@ It also has more deep learning libraries, more libraries in general, and Python 
 ## Libraries for Linear Algebra
 [Numpy](http://www.numpy.org/)
 * Very common library used for NLP/ML
+
+## Libraries for Data Visualization 
+[Plotly](https://plot.ly/python/)
+* It works inside Jupyter Notebooks as well!
