@@ -1,7 +1,7 @@
 # Alumni
 
 ### [Trevor Sullivan](https://www.linkedin.com/in/trevortds/)
-**Job**: Professional Services Engineer at ayfie, Inc
+**Job**: Professional Services Engineer at ayfie, Inc  
 **Graduated**: 2017  
 **PhD?**: no  
 
@@ -11,7 +11,7 @@
 **PhD?**: no  
 
 ### [Heather Lent](https://www.linkedin.com/in/heather-lent-148307116/)
-**Job**: Research Specialist at BIO5
+**Job**: Research Specialist at BIO5  
 **Graduated**: 2016  
 **PhD?**: no  
 
