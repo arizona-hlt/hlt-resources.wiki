@@ -1,0 +1,41 @@
+## Getting Started
+
+Install `Anaconda`: https://www.continuum.io/downloads
+
+The reason Anaconda is recommended, rather than the native version of Python your computer, is that Anaconda makes it easy to create and manage virtual environments. No need to worry about this too much when you are just starting out. Trust us that it will come in handy later  :)  
+
+## Python 3 or Python 2?
+
+Python 3! Why? Because Python 3 handles different encodings much better than Python 2. [Click here to read more](http://pythoncentral.io/encoding-and-decoding-strings-in-python-3-x/)
+
+## Python tutorials
+
+
+## Libraries for NLP
+[NLTK: Natural Language Toolkit](http://www.nltk.org/)
+*  A good library for Python beginners
+
+[SpaCy](https://spacy.io/)
+*  Faster than NLTK and more advanced, but less stable.
+
+[Py-processors](https://github.com/myedibleenso/py-processors)
+* Based on [this Scala library](https://github.com/clulab/processors) developed by the CLU Lab at the University of Arizona. Has special capabilities for working with biomedical text. 
+
+
+## Libraries for Machine Learning 
+[Scikit Learn](http://scikit-learn.org/stable/)
+* Basic machine learning algorithms. 
+
+[Gensim](https://radimrehurek.com/gensim/)
+* Do topic modeling, train word2vec or doc2vec, and more
+
+## Libraries for Deep Learning
+[Keras](https://keras.io/)
+
+[PyTorch](http://pytorch.org/)
+
+[TensorFlow](https://www.tensorflow.org/)
+ 
+## Libraries for Linear Algebra
+[Numpy](http://www.numpy.org/)
+* Very common library used for NLP/ML
