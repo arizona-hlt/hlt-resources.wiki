@@ -1,0 +1,5 @@
+## Introductory Resources for Computer Science
+* [Udacity Free Course: Intro to Computer Science](https://www.udacity.com/course/intro-to-computer-science--cs101)
+
+## Python Programing 
+* [Recommended Python Programing Book](https://www.amazon.com/Core-Python-Applications-Programming-3rd/dp/0132678209/ref=sr_1_2?s=books&ie=UTF8&qid=1498075910&sr=1-2)
