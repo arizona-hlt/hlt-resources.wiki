@@ -14,5 +14,5 @@ paper: https://arxiv.org/pdf/1409.0473.pdf
 ### `Seq2Seq` with `pointer`
 paper: http://www.aclweb.org/anthology/P/P17/P17-1099.pdf
 
-### 'GANS': Generative Adversarial Networks
+### `GANS`: Generative Adversarial Networks
 paper: https://arxiv.org/abs/1705.10929
