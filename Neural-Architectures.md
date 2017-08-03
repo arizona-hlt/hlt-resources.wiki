@@ -16,4 +16,5 @@ paper: http://www.aclweb.org/anthology/P/P17/P17-1099.pdf
 
 ### `GANS`: Generative Adversarial Networks
 paper: https://arxiv.org/abs/1705.10929
+
 blog: https://medium.com/@yoav.goldberg/clarifications-re-adversarial-review-of-adversarial-learning-of-nat-lang-post-62acd39ebe0d
