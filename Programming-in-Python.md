@@ -46,6 +46,7 @@ Or you could do `ssh -L 80:<server>:8888 <user>@<server>` and you don't have to 
 
 ## Libraries for Deep Learning
 [Keras](https://keras.io/)
+    *[Cheat Sheet](https://www.datacamp.com/community/blog/keras-cheat-sheet)
 
 [PyTorch](http://pytorch.org/)
 
@@ -54,6 +55,7 @@ Or you could do `ssh -L 80:<server>:8888 <user>@<server>` and you don't have to 
 ## Libraries for Linear Algebra
 [Numpy](http://www.numpy.org/)
 * Very common library used for NLP/ML
+* [Cheat Sheet](https://www.datacamp.com/community/blog/python-numpy-cheat-sheet)
 
 ## Libraries for Data Visualization 
 [Plotly](https://plot.ly/python/)
