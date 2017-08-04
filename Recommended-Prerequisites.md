@@ -9,3 +9,4 @@
 
 ### Linear Algebra
 * [Interactive Linear Algebra Textbook](http://immersivemath.com/ila/index.html)
+* [Linear Algebra Cheat Sheet for Deep Learning](https://medium.com/towards-data-science/linear-algebra-cheat-sheet-for-deep-learning-cd67aba4526c)
