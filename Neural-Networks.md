@@ -7,3 +7,5 @@ If you don't know anything about NNs, we recommend you start with these sources:
 ## Other Resources for Neural Networks
 * [Convolutional Neural Networks for Visual Recognition](http://cs231n.github.io/neural-networks-1/#actfun)
 * [Introduction to NLP, deep learning and their intersection](https://www.youtube.com/watch?v=Qy0oEkCZkBI&list=PLlJy-eBtNFt4CSVWYqscHDdP58M3zFHIG)
+* [Deep Learning with Emojis (not Math)](https://tech.instacart.com/deep-learning-with-emojis-not-math-660ba1ad6cdc)
+
