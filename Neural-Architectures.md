@@ -8,6 +8,8 @@ blog: http://colah.github.io/posts/2015-08-Understanding-LSTMs/
 ### `Seq2Seq`: Sequence-to-Sequence
 paper: https://arxiv.org/pdf/1409.3215v3.pdf
 
+tutorial: [Seq2seq tutorial at ICML](https://t.co/3igPhOV2KW)
+
 ### `attention` in `Seq2Seq`
 paper: https://arxiv.org/pdf/1409.0473.pdf
 
