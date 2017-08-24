@@ -45,8 +45,9 @@ Or you could do `ssh -L 80:<server>:8888 <user>@<server>` and you don't have to 
 * Do topic modeling, train word2vec or doc2vec, and more
 
 ## Libraries for Deep Learning
+
 [Keras](https://keras.io/)
-    *[Cheat Sheet](https://www.datacamp.com/community/blog/keras-cheat-sheet)
+* [Cheat Sheet](https://www.datacamp.com/community/blog/keras-cheat-sheet)
 
 [PyTorch](http://pytorch.org/)
 
@@ -60,3 +61,13 @@ Or you could do `ssh -L 80:<server>:8888 <user>@<server>` and you don't have to 
 ## Libraries for Data Visualization 
 [Plotly](https://plot.ly/python/)
 * It works inside Jupyter Notebooks as well!
+
+## Other resources
+[Cheat Sheet of Machine Learning and Python (and Math) Cheat Sheets](https://unsupervisedmethods.com/cheat-sheet-of-machine-learning-and-python-and-math-cheat-sheets-a4afe4e791b6)
+* A cheat sheet of cheat sheets for ML libs in Python, as well as math cheat sheets
+
+[English Stopwords and Python libraries](https://martinapugliese.github.io/english-stopwords/?utm_content=bufferbeb96&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
+* Python libraries to help you clean your data of stopwords 
+
+[Tales of Data Science](https://github.com/martinapugliese/tales-science-data)
+* Jupyter Notebooks for all areas of data science
