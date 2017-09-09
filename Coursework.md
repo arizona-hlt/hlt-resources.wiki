@@ -6,7 +6,7 @@
 - CSC 577: Introduction to Computer Vision (FALL)
 - CSC 522: Parallel & Distributed Computing (FALL)
 - CSC 545: Design & Analysis of Algorithms (FALL)
-- **CSC 544: Data Visualization (FALL OR SPRING)** 
+- CSC 544: Data Visualization (FALL OR SPRING)
 - CSC 560: Database Systems Implementation (SPRING)
 - **CSC 583: Text Retrieval and Web Search (SPRING)**
 - **CSC 665: (the topic varies year to year)**
