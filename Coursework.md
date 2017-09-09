@@ -1,27 +1,29 @@
 # Recommended courses
 
+(**bolded** courses are the most relevant for HLT/NLP. Other courses are for general data science)
+
 ##### CSC
 - CSC 577: Introduction to Computer Vision (FALL)
-- CSC 522: Parallel & Distributed Computing (FALL) ****
+- CSC 522: Parallel & Distributed Computing (FALL)
 - CSC 545: Design & Analysis of Algorithms (FALL)
-- CSC 544: Data Visualization (FALL OR SPRING) **** 
+- **CSC 544: Data Visualization (FALL OR SPRING)** 
 - CSC 560: Database Systems Implementation (SPRING)
-- CSC 583: Text Retrieval and Web Search (SPRING)
-- CSC 665: (the topic varies year to year)
+- **CSC 583: Text Retrieval and Web Search (SPRING)**
+- **CSC 665: (the topic varies year to year)**
     - Advanced Topics in Computational Intelligence (SPRING)
     - Computational Data Science (SPRING) 
 
 ##### INFO
-- INFO 520: Applied Cyberinfrastructure Concepts (FALL) ****
-- INFO 521: Introduction to Machine Learning (FALL) ****
-- INFO 555: Applied NLP (FALL)
-- INFO 510: Bayesian Modeling and Inference (SPRING) ****
-- INFO 550: Introduction to AI (SPRING) ****
+- INFO 520: Applied Cyberinfrastructure Concepts (FALL)
+- **INFO 521: Introduction to Machine Learning (FALL)**
+- **INFO 555: Applied NLP (FALL)**
+- INFO 510: Bayesian Modeling and Inference (SPRING)
+- **INFO 550: Introduction to AI (SPRING)**
 
 ##### LING
-- LING 539: Statistical NLP (FALL)  **REQUIRED FOR HLT**
-- LING 582: Advanced Statistical NLP (FALL)
-- Ling 578: Speech Technology (SPRING) **REQUIRED FOR HLT**
+- **LING 539: Statistical NLP (FALL)**  **REQUIRED FOR HLT**
+- **LING 582: Advanced Statistical NLP (FALL)**
+- **Ling 578: Speech Technology (SPRING)** **REQUIRED FOR HLT**
 
 ##### MATH, STAT, SIE
 - MATH 565A: Stochastic Processes (Fall ODD*)
