@@ -1,6 +1,6 @@
 # Linguistics Department
 ## Current
-* Sandiway Fong (on sabbatical)
+* Sandiway Fong
   * Director of the HLT program
 * Mike Hammond
   * Loves formal stuff and Haskell :)
