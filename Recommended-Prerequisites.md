@@ -4,7 +4,7 @@
 ## Python Programing 
 * [Recommended Python Programing Book](https://www.amazon.com/Core-Python-Applications-Programming-3rd/dp/0132678209/ref=sr_1_2?s=books&ie=UTF8&qid=1498075910&sr=1-2)
 * [PyCharm Debugging Guide](https://www.jetbrains.com/help/pycharm/2017.1/debugging.html#d414505e37)
-
+* [Google's Python class] (https://developers.google.com/edu/python/)
 ## Math
 
 ### Linear Algebra
